@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f3f6f5, #141a19);
+  --panel: light-dark(#ffffff, #1d2523);
+  --text: light-dark(#17211f, #e6eeec);
+  --muted: light-dark(#56645f, #9aaba6);
+  --line: light-dark(#d3dcd9, #35413e);
+  --accent: light-dark(#0b7a5e, #45c79f);
+  --strike: light-dark(#c62828, #ff8a80);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  padding: 48px 20px;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+main { max-width: 520px; margin: 0 auto; }
+h1 { margin: 0; font-size: 24px; line-height: 1.2; }
+header p { margin: 6px 0 0; color: var(--muted); }
+small { display: block; color: var(--muted); font-size: 13px; }
+
+.sample {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 28px 0;
+  font: 22px/1.3 ui-monospace, Consolas, monospace;
+}
+.sample s { color: var(--muted); text-decoration-color: var(--strike); text-decoration-thickness: 2px; }
+.sample .arrow { color: var(--muted); }
+.sample strong { color: var(--accent); }
+
+form {
+  padding: 20px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+fieldset { margin: 0; padding: 0; border: 0; }
+legend { margin-bottom: 10px; padding: 0; font-weight: 600; }
+
+.formats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.format {
+  position: relative;
+  padding: 12px 40px 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.format input { position: absolute; top: 12px; right: 12px; }
+.format:has(:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+
+input { accent-color: var(--accent); }
+input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+#jpg-options { margin-top: 16px; }
+.row { display: flex; align-items: center; gap: 12px; min-height: 40px; }
+.row label { flex: 1; }
+.row input[type="range"] { flex: 1; min-width: 80px; }
+.row output { min-width: 5ch; text-align: right; font-variant-numeric: tabular-nums; }
+
+.keep {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.keep input { flex: none; width: 16px; height: 16px; margin: 3px 0 0; }
+
+#status { min-height: 1.5em; margin: 12px 0 0; color: var(--accent); }
+#status.error { color: var(--strike); }
+
+@media (max-width: 420px) {
+  .formats { grid-template-columns: 1fr; }
+}
+
+/* Browsers cap popups at 600px tall. */
+.popup body { width: 380px; padding: 16px; }
+.popup h1 { font-size: 18px; }
+.popup .sample { margin: 14px 0; font-size: 18px; }
+.popup form { padding: 14px; }
+.popup .formats { grid-template-columns: 1fr 1fr; }
+.popup .keep { margin-top: 14px; padding-top: 14px; }
+.popup #status { margin-top: 8px; }

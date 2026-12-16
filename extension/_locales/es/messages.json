@@ -1,0 +1,19 @@
+{
+  "extDescription": { "message": "Haz clic derecho en cualquier imagen y descárgala en PNG o JPG en lugar de WEBP." },
+  "downloadFailed": {
+    "message": "NoMoreWEBP: no se pudo descargar la imagen ($REASON$)",
+    "placeholders": { "reason": { "content": "$1" } }
+  },
+  "optionsTitle": { "message": "Opciones de NoMoreWEBP" },
+  "intro": { "message": "Haz clic derecho en una imagen y elige «Download no WEBP»." },
+  "sampleName": { "message": "foto" },
+  "formatLegend": { "message": "Guardar las imágenes en" },
+  "pngHint": { "message": "Sin pérdida de calidad, conserva la transparencia" },
+  "jpgHint": { "message": "Archivos más ligeros, sin transparencia" },
+  "qualityLabel": { "message": "Calidad del JPG" },
+  "backgroundLabel": { "message": "Color para las zonas transparentes" },
+  "keepLabel": { "message": "Conservar el original si no es WEBP ni AVIF" },
+  "keepHint": { "message": "Las imágenes JPG, PNG, GIF y SVG se guardan intactas, y los GIF siguen animados." },
+  "saved": { "message": "Guardado" },
+  "saveFailed": { "message": "No se pudieron guardar los cambios" }
+}

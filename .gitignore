@@ -1,0 +1,18 @@
+# Local tooling and machine-specific settings
+.claude/
+.vscode/
+.idea/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Secrets and extension signing keys
+.env*
+*.pem
+*.key
+
+# Packaged builds
+web-ext-artifacts/
+*.zip
+*.crx
+*.xpi

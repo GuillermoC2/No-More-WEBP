@@ -1,0 +1,19 @@
+{
+  "extDescription": { "message": "Right-click any image and download it as PNG or JPG instead of WEBP." },
+  "downloadFailed": {
+    "message": "NoMoreWEBP: the image could not be downloaded ($REASON$)",
+    "placeholders": { "reason": { "content": "$1" } }
+  },
+  "optionsTitle": { "message": "NoMoreWEBP options" },
+  "intro": { "message": "Right-click an image and choose “Download no WEBP”." },
+  "sampleName": { "message": "photo" },
+  "formatLegend": { "message": "Save images as" },
+  "pngHint": { "message": "No quality loss, keeps transparency" },
+  "jpgHint": { "message": "Smaller files, no transparency" },
+  "qualityLabel": { "message": "JPG quality" },
+  "backgroundLabel": { "message": "Color behind transparent areas" },
+  "keepLabel": { "message": "Keep the original if it isn’t WEBP or AVIF" },
+  "keepHint": { "message": "JPG, PNG, GIF and SVG images are saved untouched, so GIFs stay animated." },
+  "saved": { "message": "Saved" },
+  "saveFailed": { "message": "Could not save the changes" }
+}
